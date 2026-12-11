@@ -98,7 +98,8 @@ blob_fixups: blob_fixups_user_type = {
         .binary_regex_replace(
             b'BluetoothAudioSession14GetAudioConfigEv',
             b'BluetoothAudioSession14GetAudioConfV4Ev',
-        ),
+        )
+        .replace_needed('libaudio_aidl_conversion_common_ndk.so', 'libaudio_aidl_conversion_common_ndk_prebuilt.so'),
     'vendor/lib64/libperfgluelayer.so': blob_fixup()
         .sig_replace('87 08 00 94', '1F 20 03 D5'),
     (
