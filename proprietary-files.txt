@@ -100,14 +100,17 @@ vendor/lib64/libsoc_helper.so|871cc6072561cf92f6d9fa3e07488889aa894979
 vendor/lib64/vendor.qti.hardware.bluetooth_sar-V1-ndk.so|92ee9b5d91ec3fafd0940abd02ab5df7a4c94cf9
 vendor/lib64/vendor.qti.hardware.bttpi-V3-ndk.so|0cd2bcd2e002d37fa8d821862b2c79fefc461eaf
 
-# Bluetooth (A2DP) - from pdx256 71.2.A.2.70
-vendor/lib64/hw/android.hardware.bluetooth.audio-impl-qti.so|ee527b6f5644e8d84235942983bfb74eef7279fc
-vendor/lib64/hw/android.hardware.bluetooth.audio_sw.so;DISABLE_DEPS|96fbeb2528dab71936fe0887a72155ef726bc800
-vendor/lib64/hw/audio.bluetooth_qti.default.so|8141b4bce3fd31ffced71235d1b843c287dccf7a
-vendor/lib64/btaudio_offload_if.so|7b2e470ba27266052146024fd2c43aa33736758a
-vendor/lib64/libbluetooth_audio_session_aidl_qti.so|f86d7b61f1ab0c2121da61aff6f4b4e65f306cd5
-vendor/lib64/libbluetooth_audio_session_qti.so|8f473b5f83d3c8e1132c62b1652760ce59edb625
-vendor/lib64/libbluetooth_audio_session_qti_2_1.so|0d5246efbcb65e2898e16b321762ad0dc852a63a
+# Bluetooth (A2DP) - from Motorola stock
+vendor/lib64/hw/android.hardware.bluetooth.audio-impl-qti.so
+vendor/lib64/hw/android.hardware.bluetooth.audio_sw.so;DISABLE_DEPS
+vendor/lib64/hw/audio.bluetooth_qti.default.so
+vendor/lib64/btaudio_offload_if.so
+vendor/lib64/libbluetooth_audio_session_aidl_qti.so
+vendor/lib64/libbluetooth_audio_session_qti.so
+vendor/lib64/libbluetooth_audio_session_qti_2_1.so
+
+# Bluetooth (Motorola LHDC AIDL)
+vendor/lib64/vendor.qti.hardware.bluetooth.audio-V2-moto-ndk.so
 
 # C2PA
 vendor/bin/hw/vendor.qti.hardware.c2pa-aidl-service-qti

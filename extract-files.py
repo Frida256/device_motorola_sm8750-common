@@ -55,6 +55,14 @@ lib_fixups: lib_fixups_user_type = {
 }
 
 blob_fixups: blob_fixups_user_type = {
+    (
+        'vendor/lib64/libbluetooth_audio_session_aidl_qti.so',
+        'vendor/lib64/btaudio_offload_if.so',
+    ): blob_fixup()
+        .replace_needed(
+            'vendor.qti.hardware.bluetooth.audio-V2-ndk.so',
+            'vendor.qti.hardware.bluetooth.audio-V2-moto-ndk.so',
+        ),
     'system_ext/etc/permissions/moto-telephony.xml': blob_fixup().regex_replace(
         '/system/', '/system_ext/'
     ),
