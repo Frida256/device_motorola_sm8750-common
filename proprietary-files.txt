@@ -78,27 +78,27 @@ vendor/etc/ap_gain_mmul.bin
 # Audio SoundFX
 vendor/lib64/soundfx/libquasar.so;DISABLE_DEPS
 
-# Bluetooth - from pdx256 71.2.A.2.70
-vendor/bin/hw/android.hardware.bluetooth@aidl-service-qti|bd8664cb72a98893e5af9a14fc5d01c15466f235
-vendor/etc/init/android.hardware.bluetooth@aidl-service-qti.rc|aba655e902c490e552af8e3a41177c8d98748ac2
-vendor/etc/vintf/manifest/bluetooth-finder.xml|8f260b0f53c28320ea87f49a0beec4415fcfe3d6
-vendor/etc/vintf/manifest/bluetooth_hci.xml|13a5f20e77b01b8f78b916c6efbb4cf6bafa8205
-vendor/etc/vintf/manifest/bluetooth_sar.xml|6ecdea14f258c198ec1234d966c410beb291236b
-vendor/etc/vintf/manifest/bt_lmp_event-saidl.xml|45bbd6f22553d4f1a8103f99d02e6a7be06b3994
-vendor/etc/vintf/manifest/bttpi-saidl.xml|a49eea4c62be9c856dfa842db8f08d2a87ff21dd
-vendor/etc/vintf/manifest/manifest_btaudiocoreservices_qti.xml|99c1c1cef69952852d30be97dd58067471825cbc
-vendor/lib64/hw/android.hardware.bluetooth.lmp_event-impl-qti.so|32612d8f9d14144c55a23edc83856b3fe87a9e47
-vendor/lib64/hw/android.hardware.bluetooth@1.0-impl-qti.so|4b425fe049b2d922d6aac9f06858c3e43ac7bc1b
-vendor/lib64/hw/android.hardware.bluetooth@aidl-impl-qti.so|352838ca789c3cd4ad18799c84f1dad6c5a56c16
-vendor/lib64/hw/mbedtls_qti.so|9bebd6b32abb0d5a8e60c8e0e059d4897cc95f7b
-vendor/lib64/hw/vendor.qti.hardware.bluetooth.finder-impl-qti.so|91a2efdfee8d3dce54ff144b3db0c0800adc335d
-vendor/lib64/hw/vendor.qti.hardware.bluetooth_sar@aidl-impl.so|b1dc5dcb922f76a5e5d4c8edc8585e6c471032de
-vendor/lib64/hw/vendor.qti.hardware.bttpi-impl.so|15453e820f57d0a3bd7d71fdf6732d4f4d1dd0d8
-vendor/lib64/libbt-hidlclient.so|8fc22f3a85ad166cb533f7f8b2d93c6d53a58a40
-vendor/lib64/libbtnv.so|0dc2bf675082049a0fbfe22d2fc0199bd135ed03
-vendor/lib64/libsoc_helper.so|871cc6072561cf92f6d9fa3e07488889aa894979
-vendor/lib64/vendor.qti.hardware.bluetooth_sar-V1-ndk.so|92ee9b5d91ec3fafd0940abd02ab5df7a4c94cf9
-vendor/lib64/vendor.qti.hardware.bttpi-V3-ndk.so|0cd2bcd2e002d37fa8d821862b2c79fefc461eaf
+# Bluetooth - from Motorola stock
+vendor/bin/hw/android.hardware.bluetooth@aidl-service-qti
+vendor/etc/init/android.hardware.bluetooth@aidl-service-qti.rc
+vendor/etc/vintf/manifest/bluetooth-finder.xml
+vendor/etc/vintf/manifest/bluetooth_hci.xml
+vendor/etc/vintf/manifest/bluetooth_sar.xml
+vendor/etc/vintf/manifest/bt_lmp_event-saidl.xml
+vendor/etc/vintf/manifest/bttpi-saidl.xml
+vendor/etc/vintf/manifest/manifest_btaudiocoreservices_qti.xml
+vendor/lib64/hw/android.hardware.bluetooth.lmp_event-impl-qti.so
+vendor/lib64/hw/android.hardware.bluetooth@1.0-impl-qti.so
+vendor/lib64/hw/android.hardware.bluetooth@aidl-impl-qti.so
+vendor/lib64/hw/mbedtls_qti.so
+vendor/lib64/hw/vendor.qti.hardware.bluetooth.finder-impl-qti.so
+vendor/lib64/hw/vendor.qti.hardware.bluetooth_sar@aidl-impl.so
+vendor/lib64/hw/vendor.qti.hardware.bttpi-impl.so
+vendor/lib64/libbt-hidlclient.so
+vendor/lib64/libbtnv.so
+vendor/lib64/libsoc_helper.so
+vendor/lib64/vendor.qti.hardware.bluetooth_sar-V1-ndk.so
+vendor/lib64/vendor.qti.hardware.bttpi-V3-ndk.so
 
 # Bluetooth (A2DP) - from Motorola stock
 vendor/lib64/hw/android.hardware.bluetooth.audio-impl-qti.so
@@ -110,7 +110,7 @@ vendor/lib64/libbluetooth_audio_session_qti.so
 vendor/lib64/libbluetooth_audio_session_qti_2_1.so
 
 # Bluetooth (Motorola LHDC AIDL)
-vendor/lib64/vendor.qti.hardware.bluetooth.audio-V2-moto-ndk.so
+vendor/lib64/vendor.qti.hardware.bluetooth.audio-V2-ndk.so:vendor/lib64/vendor.qti.hardware.bluetooth.audio-V2-moto-ndk.so;FIX_SONAME
 
 # C2PA
 vendor/bin/hw/vendor.qti.hardware.c2pa-aidl-service-qti
