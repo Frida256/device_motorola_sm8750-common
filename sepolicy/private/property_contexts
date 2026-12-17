@@ -1,0 +1,3 @@
+
+# Motorola Bluetooth properties
+persist.mot_bt.    u:object_r:mot_bt_prop:s0    prefix

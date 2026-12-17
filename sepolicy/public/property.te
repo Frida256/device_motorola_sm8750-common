@@ -1,0 +1,3 @@
+
+# Motorola Bluetooth properties
+system_public_prop(mot_bt_prop)

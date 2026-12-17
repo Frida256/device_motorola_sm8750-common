@@ -1,1 +1,4 @@
 dontaudit hal_audio_default debugfs:dir read;
+
+# Allow reading Motorola Bluetooth properties
+get_prop(hal_audio_default, mot_bt_prop)
