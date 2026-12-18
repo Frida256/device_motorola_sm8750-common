@@ -109,9 +109,6 @@ vendor/lib64/libbluetooth_audio_session_aidl_qti.so
 vendor/lib64/libbluetooth_audio_session_qti.so
 vendor/lib64/libbluetooth_audio_session_qti_2_1.so
 
-# Bluetooth (Motorola LHDC AIDL)
-vendor/lib64/vendor.qti.hardware.bluetooth.audio-V2-ndk.so:vendor/lib64/vendor.qti.hardware.bluetooth.audio-V2-moto-ndk.so;FIX_SONAME
-
 # C2PA
 vendor/bin/hw/vendor.qti.hardware.c2pa-aidl-service-qti
 vendor/bin/C2PAInternetService
