@@ -80,7 +80,7 @@ CONFIG_HAL_SRC_DIR := $(AUDIO_HAL_DIR)/configs/sun
 
 $(foreach sku, kera sun, \
     $(eval PRODUCT_COPY_FILES += \
-        $(CONFIG_HAL_SRC_DIR)/audio_effects_config.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio/sku_$(sku)/audio_effects_config.xml \
+        $(if $(and $(filter kera,$(sku)),$(TARGET_MOTO_KERA_EFFECTS_CONFIG)),$(TARGET_MOTO_KERA_EFFECTS_CONFIG),$(CONFIG_HAL_SRC_DIR)/audio_effects_config.xml):$(TARGET_COPY_OUT_VENDOR)/etc/audio/sku_$(sku)/audio_effects_config.xml \
         $(CONFIG_HAL_SRC_DIR)/audio_policy_configuration.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio/sku_$(sku)/audio_policy_configuration.xml \
         $(CONFIG_HAL_SRC_DIR)/quasar_config.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio/sku_$(sku)/quasar_config.xml \
     ))
